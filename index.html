@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No One Left — Couch co-op zombie survival</title>
+<meta name="description" content="No One Left is a top-down couch co-op zombie survival roguelite for 1–4 players. Split screen, Remote Play Together, crazy weapon combos. Wishlist it on Steam.">
+<meta name="theme-color" content="#0b0d0c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="No One Left — Couch co-op zombie survival">
+<meta property="og:description" content="Survive the horde with up to 4 friends on one screen. Wishlist on Steam.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/NoOneLeftRough-Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/img/hero.webp" as="image" media="(min-width: 761px)">
+<link rel="preload" href="assets/img/hero_m.webp" as="image" media="(max-width: 760px)">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="nav-logo" href="#top" aria-label="No One Left"><img src="assets/img/logo_line.webp" alt="No One Left" width="180" height="34"></a>
+  <nav class="nav-links">
+    <a href="#trailer" data-i18n="nav.trailer">Trailer</a>
+    <a href="#features" data-i18n="nav.features">Features</a>
+    <a href="#press" data-i18n="nav.press">Press</a>
+  </nav>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="btn btn-sm" href="https://store.steampowered.com/app/5788630/" target="_blank" rel="noopener" data-i18n="cta.wishlist">Wishlist</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <h1 class="hero-logo"><img src="assets/img/logo.webp" alt="No One Left" width="950" height="579"></h1>
+      <div class="hero-cta">
+      <p class="hero-tag" data-i18n="hero.tag">Couch co-op zombie survival for 1–4 players</p>
+      <a class="btn btn-big" href="https://store.steampowered.com/app/5788630/" target="_blank" rel="noopener">
+        <svg class="steam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-9.96 9.1l5.36 2.22a2.8 2.8 0 0 1 1.6-.5l2.4-3.47v-.05a3.79 3.79 0 1 1 3.79 3.79h-.09l-3.42 2.44a2.84 2.84 0 0 1-5.62.56L2.3 14.5A10 10 0 1 0 12 2Zm-4.7 15.17-1.23-.51a2.13 2.13 0 1 0 1.17-2.9l1.27.53a1.57 1.57 0 1 1-1.2 2.9Zm9.5-7.37a2.52 2.52 0 1 0-2.52 2.53 2.53 2.53 0 0 0 2.52-2.53Zm-4.4 0a1.89 1.89 0 1 1 1.88 1.9 1.89 1.89 0 0 1-1.88-1.9Z"/></svg>
+        <span data-i18n="cta.wishlistSteam">Wishlist on Steam</span>
+      </a>
+      <p class="hero-sub" data-i18n="hero.sub">Coming soon to PC</p>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#trailer" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- TRAILER -->
+  <section class="section trailer" id="trailer">
+    <h2 class="title" data-i18n="trailer.title">Trailer</h2>
+    <!-- When the trailer exists, put its YouTube id in data-youtube (e.g. data-youtube="dQw4w9WgXcQ"). -->
+    <div class="video" data-youtube="">
+      <div class="video-placeholder">
+        <img src="assets/img/band.webp" alt="" loading="lazy" width="1920" height="620">
+        <div class="video-overlay">
+          <span class="play" aria-hidden="true"></span>
+          <p data-i18n="trailer.soon">Trailer coming soon</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section features" id="features">
+    <h2 class="title" data-i18n="features.title">Survive together</h2>
+
+    <article class="feature">
+      <div class="feature-img"><img src="assets/img/feat_heroes.webp" alt="Three survivors around a campfire, zombies behind them" loading="lazy" width="1200" height="675"></div>
+      <div class="feature-text">
+        <h3 data-i18n="f1.title">One couch. Four survivors.</h3>
+        <p data-i18n="f1.body">Grab up to three friends and play together in split screen, from 1 to 4 players. No couch? Invite them with Steam Remote Play Together and share the screen online.</p>
+      </div>
+    </article>
+
+    <article class="feature reverse">
+      <div class="feature-img"><img src="assets/img/feat_horde.webp" alt="Survivors surrounded by a zombie horde at night" loading="lazy" width="1200" height="675"></div>
+      <div class="feature-text">
+        <h3 data-i18n="f2.title">Every run is a new map</h3>
+        <p data-i18n="f2.body">Rooms, paths and surprises are generated every game. Earn money from every kill, open new rooms, survive wave after wave and spend your coins on boosters for the next run.</p>
+      </div>
+    </article>
+
+    <article class="feature">
+      <div class="feature-img"><img src="assets/img/feat_camp.webp" alt="Campfire at the survivors' camp with zombies approaching" loading="lazy" width="1200" height="675"></div>
+      <div class="feature-text">
+        <h3 data-i18n="f3.title">Meet Skrungs</h3>
+        <p data-i18n="f3.body">Half human, half zombie and always a little drunk. Skrungs, the travelling merchant, shows up mid-run with weapons, upgrades and deals you probably shouldn't trust.</p>
+      </div>
+    </article>
+
+    <div class="cards">
+      <div class="card"><img src="assets/img/ic_shop_randomweapon.webp" alt="" loading="lazy" width="64" height="64"><h4 data-i18n="c1.title">Crazy weapon combos</h4><p data-i18n="c1.body">Upgrade your guns and stack modifiers: fire, freeze, explosive, homing bullets, drones…</p></div>
+      <div class="card"><img src="assets/img/ic_ability_ninja.webp" alt="" loading="lazy" width="64" height="64"><h4 data-i18n="c2.title">Classes with abilities</h4><p data-i18n="c2.body">Ninja, medic, knight and more. Each class plays differently and brings its own ability to the team.</p></div>
+      <div class="card"><img src="assets/img/ic_event_horde.webp" alt="" loading="lazy" width="64" height="64"><h4 data-i18n="c3.title">A horde of variety</h4><p data-i18n="c3.body">Rock throwers, toxic auras and special zombies that force you to change tactics.</p></div>
+      <div class="card"><img src="assets/img/ic_event_lockedroom.webp" alt="" loading="lazy" width="64" height="64"><h4 data-i18n="c4.title">Bosses and events</h4><p data-i18n="c4.body">Locked rooms, surprise hordes, blackouts and bosses that turn a calm round into chaos.</p></div>
+      <div class="card"><img src="assets/img/ic_shop_startingmoney.webp" alt="" loading="lazy" width="64" height="64"><h4 data-i18n="c5.title">Roguelite boosters</h4><p data-i18n="c5.body">Spend what you earn between runs on permanent boosters. Easier runs pay fewer coins.</p></div>
+      <div class="card"><img src="assets/img/ic_merchant_backpack.webp" alt="" loading="lazy" width="64" height="64"><h4 data-i18n="c6.title">Made for the sofa</h4><p data-i18n="c6.body">Built for controllers from the start. Drop in, pick a class and play.</p></div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="band">
+    <div class="band-bg" aria-hidden="true"></div>
+    <div class="band-inner">
+      <h2 class="title" data-i18n="band.title">Don't leave anyone behind</h2>
+      <a class="btn btn-big" href="https://store.steampowered.com/app/5788630/" target="_blank" rel="noopener" data-i18n="cta.wishlistSteam">Wishlist on Steam</a>
+    </div>
+  </section>
+
+  <!-- PRESS -->
+  <section class="section press" id="press">
+    <h2 class="title" data-i18n="press.title">Press</h2>
+    <div class="press-grid">
+      <dl class="facts">
+        <div><dt data-i18n="press.dev">Developer</dt><dd>OCC</dd></div>
+        <div><dt data-i18n="press.platform">Platform</dt><dd>PC (Steam)</dd></div>
+        <div><dt data-i18n="press.release">Release</dt><dd data-i18n="press.releaseVal">Coming soon</dd></div>
+        <div><dt data-i18n="press.players">Players</dt><dd data-i18n="press.playersVal">1–4 local co-op · Remote Play Together</dd></div>
+        <div><dt data-i18n="press.genre">Genre</dt><dd data-i18n="press.genreVal">Top-down co-op zombie survival, roguelite</dd></div>
+      </dl>
+      <div class="press-text">
+        <p data-i18n="press.body">No One Left is a top-down co-op zombie survival game for 1 to 4 players on one screen. Survive escalating waves, open rooms on a procedurally generated map and build absurd weapon combos with your friends.</p>
+        <p data-i18n="press.contact">Keys, press kit and interviews:</p>
+        <a class="btn btn-ghost" href="mailto:NoOneLeftGame@proton.me">NoOneLeftGame@proton.me</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <img src="assets/img/logo_line.webp" alt="No One Left" width="220" height="41" loading="lazy">
+  <div class="social">
+    <a href="https://store.steampowered.com/app/5788630/" target="_blank" rel="noopener">Steam</a>
+    <a href="https://www.youtube.com/@oscarcurtoc" target="_blank" rel="noopener">YouTube</a>
+    <a href="mailto:NoOneLeftGame@proton.me" data-i18n="footer.contact">Contact</a>
+  </div>
+  <p class="legal">© 2026 OCC · <span data-i18n="footer.rights">All rights reserved.</span></p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
